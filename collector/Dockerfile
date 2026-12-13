@@ -21,7 +21,7 @@ RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache
     done; \
     test -x _build/tracium-collector
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk --no-cache add ca-certificates \
     && mkdir -p /var/lib/tracium/queue \
     && chown 10001:10001 /var/lib/tracium/queue
